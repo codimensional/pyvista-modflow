@@ -20,3 +20,4 @@ shapefile. Start with `README.md` and `just --list`.
   input bug gets a case in `tests/test_real_world_inputs.py` that fails without the fix.
 - Test data that is not openly licensed. Every file in `tests/data/` names its source and
   license in `tests/data/README.md`.
+- **A PR description opens with what changes and why, in two or three plain sentences, then before-and-after examples; mechanics come last.** A reviewer should follow it without opening the diff, and rule or ticket numbers, stacking notes, test output and open doubts belong at the end. → the `pr-description` skill in [codimensional/codim-skills](https://github.com/codimensional/codim-skills/tree/main/skills/pr-description)
